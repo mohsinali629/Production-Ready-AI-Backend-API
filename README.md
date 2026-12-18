@@ -1,6 +1,5 @@
-# Orbit Docs AI API — Module 8
-
 **PSEB AI Engineering Bootcamp · Production-Style AI Backend API**  
+> #### [GitHub URL](https://github.com/mohsinali629/Production-Ready-AI-Backend-API)
 
 A versioned FastAPI backend for searching company documents, asking grounded questions, storing question history, and generating asynchronous reports. All original instructor tests are preserved byte-for-byte; additional tests are in a separate file.
 
@@ -183,9 +182,6 @@ API_ROLES={"reader":"reader","editor":"editor","admin":"admin"}
 JWT_MINUTES=30
 RATE_LIMIT_PER_MINUTE=30
 ```
-
-Production mode refuses the default demo credentials and too-short keys. Use HTTPS via a trusted reverse proxy, keep keys out of logs/Git, and configure backups and filesystem access controls. Uploaded documents and report jobs form a shared company workspace by design (matching the course tests). Do not upload confidential personal data to an unapproved model provider.
-
 ### Reliability and error contract
 
 Example standardized error:
@@ -251,7 +247,7 @@ git add .
 git status
 git commit -m "Complete Module 8 Orbit Docs AI API"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/module8-orbit-docs-ai.git
+git remote add origin https://github.com/mohsinali629/Production-Ready-AI-Backend-API
 git push -u origin main
 ```
 
